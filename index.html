@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>AI财务 · 给小公司的本地财务工作台</title>
+  <meta name="description" content="AI财务是面向 1–100 人小公司的本地优先财务管理扩展：导入 CSV/Excel，管理工资、公积金与奖惩，查询和导出数据。无需登录，不向云端上传财务数据。">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="logo-300x300.png">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html"><img src="logo-300x300.png" alt="AI财务图标" width="42" height="42">AI财务</a>
+      <nav class="navlinks" aria-label="网站导航">
+        <a href="#features">能做什么</a>
+        <a href="#boundaries">重要边界</a>
+        <a href="support.html">支持</a>
+        <a href="privacy.html">隐私政策</a>
+        <a href="terms.html">用户协议</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Local-first · 为小公司老板做的财务助手</p>
+        <h1 id="hero-title">AI财务<span>把工资、公积金、奖惩和表格，放回一个看得懂的本地工作台。</span></h1>
+        <p class="lead">面向 1–100 人、没有专职财务团队的小公司。支持 CSV / Excel 灵活导入、可核对的字段映射、常见中文问法、筛选与图表；你的业务数据保存在当前浏览器，不需要注册账号，也不上传到云端。</p>
+        <div class="hero-actions">
+          <a class="btn spark" href="support.html">获取安装包与支持</a>
+          <a class="btn ghost" href="privacy.html">先读隐私政策</a>
+        </div>
+        <ul class="chips" aria-label="产品特点">
+          <li>微软 Edge / Chromium 扩展</li>
+          <li>无需登录</li>
+          <li>数据保存在本机</li>
+          <li>可选本地 AI</li>
+          <li>固定表头 · 本地 SVG 图表</li>
+          <li>快照回溯</li>
+        </ul>
+      </section>
+
+      <section class="section" id="features" aria-labelledby="features-title">
+        <div class="section-head">
+          <p class="eyebrow">What it does</p>
+          <h2 id="features-title">日常财务协助，少一点来回找表。</h2>
+          <p>它不是专业财税系统；它把非专业财务同事最常见的工作放在本地一个界面里，并在容易出错的地方请你先核对。</p>
+        </div>
+        <div class="grid">
+          <article class="card"><span class="num">01 / 导入</span><h3>不必先改统一模板</h3><p>读取 CSV、TSV、TXT、XLSX 等表格；识别标题行、表头、字段含义和表种，先看映射与预览再确认。通用财务表保留为原始数据表；已导入的通用表可预览、汇总和导出。</p></article>
+          <article class="card"><span class="num">02 / 工资与台账</span><h3>工资、公积金、奖惩放一起</h3><p>维护员工档案、月度工资、公积金与奖惩台账。导入表的实际值会保留，新增奖惩可叠加到工资；在工资表修改后会按你确认的项目重算。</p></article>
+          <article class="card"><span class="num">03 / 问小禾</span><h3>用中文问，表格可直接导出</h3><p>可以问“本月发工资名单”“销售部这个月发多少钱”“各部门实发排行”。支持全员工资发放清单、按部门筛选与一轮轻量追问；表格结果可导出 CSV / Excel。</p></article>
+          <article class="card"><span class="num">04 / 筛选与图表</span><h3>看得清，也找得到</h3><p>工资、公积金、奖惩与员工页提供搜索、部门/状态/类型筛选和常见指标阈值；总览提供工资走势、应发工资去向、部门人数分布等本地 SVG 图表；长表格滚动时固定表头。</p></article>
+          <article class="card"><span class="num">05 / 快照与审计</span><h3>改错了，还能回头核对</h3><p>每次数据变动自动保留最近 10 份本地快照与最近 10 天字段级变更记录；可查看差异、下载快照、导出审计 JSON 或恢复。它是便利回溯，不是不可篡改审计，也不替代 JSON 备份。</p></article>
+          <article class="card"><span class="num">06 / 本地 AI（可选）</span><h3>规则为主，端侧模型是增强</h3><p>只使用浏览器可用的内置本地模型，或你主动配置并授权本机访问的 Ollama / 兼容端点（仅 127.0.0.1 / localhost）。用于长尾问法规划、部分复杂筛选与表头补全建议；失败或输出不合法时自动回退规则。</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="boundaries" aria-labelledby="boundaries-title">
+        <div class="section-head">
+          <p class="eyebrow">Read this first</p>
+          <h2 id="boundaries-title">边界说在前面，比夸大承诺更有用。</h2>
+        </div>
+        <div class="callout">
+          <p><strong>不是专业财务、税务、代账或审计系统。</strong> 个税为简化月度估算，不是累计预扣或法定申报结果；社保、公积金默认比例等仅作演示，应以当地政策与公司实际口径为准。生成工资、发薪、入账或申报前，请由你或财务/税务等合格人员复核。</p>
+          <p><strong>不向开发者上传业务数据，但这不是“零网络请求”。</strong> 本机 AI 会访问本机回环地址，浏览器可能下载/更新内置模型，打开本网站或商店也属于网络访问。扩展没有登录、云同步、审批、多用户权限或防篡改审计；本地存储与导出文件未由本扩展加密，请自行保管并定期备份。</p>
+          <p><strong>AI 可能出错，默认也不是完全关闭。</strong> AI 默认处于“自动”模式且规则优先：当浏览器提供可用内置模型且规则没听懂时会尝试 AI；本机 Ollama 必须由你保存并同意地址权限。你可以在“数据与设置 → AI 增强设置”选择“关闭 AI（只用规则）”。</p>
+          <p><strong>上架状态：</strong>Edge 加载项商店的提交/审核可能仍在进行中，只有商店公开状态与链接出现后才算已上架。当前如需使用，请通过支持页联系获取可手动加载的候选安装包，并先阅读随扩展提供的使用说明。</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow" style="color:#f0ce86">Support</p>
+            <h2 id="contact-title">遇到问题，先看支持页或发邮件。</h2>
+            <p>联系支持时请描述版本、Windows/Edge 版本与复现步骤；请使用演示或脱敏后的截图，不要附上真实工资表或不必要的员工信息。</p>
+          </div>
+          <div style="text-align:right">
+            <a class="email" href="mailto:ztengfei@hotmail.com">ztengfei@hotmail.com</a>
+            <p style="margin-top:8px"><a href="support.html" style="color:#bfe0ce">查看支持与常见问题 →</a></p>
+          </div>
+        </div>
+        <p class="note">维护者：Tengfei（个人开发者） · 产品：AI财务 · 本页为产品介绍，不构成专业财务、税务或法律意见。</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="foot">
+        <span>© 2026 AI财务 · 本地优先，给小公司用的日常财务协助工具。</span>
+        <nav aria-label="法律与支持">
+          <a href="support.html">支持</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+          <a href="mailto:ztengfei@hotmail.com">邮件联系</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

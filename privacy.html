@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AI财务隐私政策 · AI Finance Privacy Policy</title>
+  <style>
+    :root { --bg:#f6f2e8; --paper:#fffdf8; --ink:#23302b; --muted:#5e6a63; --line:#dcd4c4; --brand:#2e6e5e; --soft:#eaf3ee; --warn:#fff3d6; --warn-ink:#614600; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", Arial, sans-serif; }
+    a { color:var(--brand); text-underline-offset:3px; }
+    .wrap { width:min(930px, calc(100% - 32px)); margin:0 auto; }
+    header { padding:40px 0 22px; border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:center; gap:12px; margin:0 0 14px; font-weight:750; letter-spacing:.02em; }
+    .mark { display:inline-grid; place-items:center; width:38px; height:38px; border-radius:11px; background:var(--brand); color:#fff; font-size:19px; }
+    h1 { margin:0 0 10px; font-size:clamp(28px, 4.5vw, 42px); line-height:1.18; letter-spacing:-.02em; }
+    .sub { color:var(--muted); margin:0; }
+    .badge { display:inline-block; margin:12px 8px 0 0; padding:3px 10px; border:1px solid #bfd7cb; border-radius:999px; background:var(--soft); color:#1e5a4b; font-size:13px; font-weight:650; }
+    .draft { margin:18px 0 0; padding:14px 16px; border:1px solid #e4c26c; border-left:5px solid #b98712; border-radius:8px; background:var(--warn); color:var(--warn-ink); }
+    nav { display:flex; flex-wrap:wrap; gap:8px 16px; padding:14px 0; border-bottom:1px solid var(--line); font-size:14px; }
+    main { background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:clamp(20px, 4vw, 42px); margin:24px auto 44px; box-shadow:0 10px 30px rgba(48,40,25,.05); }
+    section + section { margin-top:54px; padding-top:38px; border-top:2px solid var(--line); }
+    h2 { margin:0 0 6px; font-size:clamp(24px, 3vw, 31px); line-height:1.25; }
+    h3 { margin:28px 0 7px; font-size:19px; line-height:1.4; }
+    p { margin:9px 0; }
+    ul, ol { padding-left:1.35em; margin:9px 0; }
+    li { margin:6px 0; }
+    li > ul { margin-top:5px; }
+    code { font:0.9em/1.5 ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; background:#f0ece2; border:1px solid #e5dfd2; border-radius:5px; padding:1px 5px; word-break:break-word; }
+    .note { margin:14px 0; padding:12px 15px; border-left:4px solid var(--brand); background:#f2f8f4; border-radius:0 8px 8px 0; }
+    .todo { display:inline; background:#fff0c7; color:#563800; border:1px dashed #c28a00; border-radius:5px; padding:1px 6px; font-weight:700; }
+    .lead { font-size:18px; }
+    .meta { color:var(--muted); font-size:14px; }
+    .table-wrap { overflow-x:auto; margin:14px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14.5px; line-height:1.65; }
+    th, td { border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top; }
+    th { background:#f5efe2; font-weight:700; white-space:nowrap; }
+    .en { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+    .en h3 { letter-spacing:.005em; }
+    footer { color:var(--muted); font-size:13px; padding:0 0 34px; }
+    .top { display:block; margin:0 0 10px; font-size:13px; }
+    :target { scroll-margin-top:16px; }
+    @media print { body { background:#fff; } .wrap { width:100%; } main { border:0; box-shadow:none; padding:0; } nav,.top { display:none; } }
+  </style>
+  <link rel="icon" type="image/png" href="logo-300x300.png">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand"><span class="mark" aria-hidden="true">禾</span> AI财务 · 隐私政策</p>
+      <h1>AI财务隐私政策<br><span class="en" lang="en">AI Finance Privacy Policy</span></h1>
+      <p class="sub">最后更新日期 / Last updated：<strong>2026-12-27</strong> · 适用版本：AI财务 v0.3.1（Microsoft Edge / Chromium Manifest V3 扩展）</p>
+      <span class="badge">个人开发者 / Individual developer</span>
+      <span class="badge">无账号 · 无开发者服务器 / No account or developer server</span>
+      <span class="badge">本地优先 / Local-first</span>
+    </header>
+
+    <nav aria-label="页面导航 / Page navigation">
+      <a href="index.html">AI财务首页</a>
+      <a href="support.html">支持 / Support</a>
+      <a href="terms.html">用户协议 / Terms</a>
+      <a href="#zh">中文全文</a>
+      <a href="#en" lang="en">English</a>
+      <a href="#contact-zh">联系 / Contact</a>
+    </nav>
+
+    <main>
+      <section id="zh" lang="zh-CN" aria-labelledby="zh-title">
+        <h2 id="zh-title">AI财务隐私政策（中文）</h2>
+        <p class="lead">AI财务是一款由个人开发者维护的本地优先工资/财务协助扩展。它不需要账号，开发者没有用于接收你业务数据的服务器。你的数据留在当前浏览器里，AI 也只面向本机；主动导出的文件是明文。</p>
+        <div class="note"><strong>先看重点：</strong>扩展不收集、不上传业务数据给开发者，不做广告、画像或出售。<strong>AI 默认启用“自动”模式，并不是默认关闭</strong>；若浏览器提供可用的内置本地模型，问小禾规则未命中时可能自动调用它。Ollama 必须先由你填写端点与模型、保存并同意本机地址权限。详见第 5 节。</div>
+
+        <h3>1. 运营者、适用范围与联系方式</h3>
+        <p>AI财务由一名独立个人开发者开发和维护，<strong>不是公司，也不代表 Microsoft、Microsoft Edge 或任何政府/监管机构</strong>。发布者显示名称：<strong>Tengfei</strong>（由用户确认的公开显示名）。</p>
+        <p>本政策适用于扩展本身；不适用于 Microsoft Edge、你的浏览器/操作系统、浏览器内置模型提供者、你自行安装的 Ollama 或其他模型/软件，以及你主动打开或导出的第三方网站、文件夹或云同步服务。这些第三方有自己的条款与隐私政策。</p>
+        <p id="contact-zh">支持/隐私联系邮箱：<a href="mailto:ztengfei@hotmail.com">ztengfei@hotmail.com</a>。我们通常会在合理时间内查看并回复支持邮件。</p>
+
+        <h3>2. 一分钟概览</h3>
+        <ul>
+          <li><strong>个人开发者、无账号、无自建服务器。</strong> 不需要注册或登录；开发者没有接收或存储你业务数据的服务器、云端数据库或账号系统。</li>
+          <li><strong>不收集、不上传给你开发者。</strong> 没有广告、遥测、使用统计、埋点、崩溃上报、用户画像或数据出售。</li>
+          <li><strong>数据默认只在本机浏览器。</strong> 当前业务数据在 <code>chrome.storage.local</code>，快照与变更记录在本地 IndexedDB。</li>
+          <li><strong>AI 只面向本机。</strong> 只可能调用浏览器提供的内置本地模型，或你主动配置并授权的 <code>127.0.0.1</code> / <code>localhost</code> 本机端点；没有开发者服务器或云端 AI 兜底。AI 默认处于启用的“自动”模式，可在设置中关闭。</li>
+          <li><strong>主动导出是明文。</strong> JSON 备份、快照/审计、CSV、Excel 未加密；导出后由你保管。</li>
+        </ul>
+
+        <h3>3. 处理哪些数据、为什么处理</h3>
+        <p>这里的“处理”是指在本机读取、计算、保存、显示和导出，<strong>不代表开发者远程收集</strong>。为提供工资、公积金、奖惩、导入、查询、图表、备份和回溯功能，扩展会在本机处理你主动录入或导入的下列信息：</p>
+        <ul>
+          <li>公司/组织名称与工资口径设置（如个税起征点、社保/公积金比例等）；</li>
+          <li>员工档案：姓名、工号、部门、岗位、入职日期、在职状态、基本工资、岗位津贴、绩效、社保/公积金基数、专项附加扣除等；</li>
+          <li>工资记录：月份、应发/实发、各项工资/扣款/奖励/惩罚、个税、个人及单位社保、个人及单位公积金、单位成本、银行卡后四位、备注等；</li>
+          <li>奖惩台账：员工、类型、金额、日期、事由、备注等；</li>
+          <li>你导入的 CSV / Excel / TSV / TXT / ODS 工作表内容、识别出的列名、原始行与数据表（可能包含你文件中的其他列，如身份证号、手机号、银行账号、费用、流水、发票等，<strong>取决于你导入了什么</strong>）；</li>
+          <li>你创建的分析、问小禾结果与导出内容，以及相关的本地快照和变更记录。</li>
+        </ul>
+        <p>这些数据可能包含<strong>高度敏感的个人信息和财务信息</strong>。用途仅是提供你要求的功能：显示与编辑、计算、校验映射、问答/筛选、图表、快照回溯、导入/导出和备份；不用于广告、画像、信用评估、出售或与核心功能无关的目的。</p>
+        <p><strong>你的责任与处理依据：</strong>你（使用 AI财务的个人或公司）负责决定输入哪些员工/财务数据、是否有权处理、是否已按适用法律履行告知/同意/制度等义务以及保存多久。请在录入或导入前确认已获必要授权，只提供实现工资/财务管理所必需的信息；<strong>不要导入与用途无关的身份证号、完整银行卡号、健康信息等</strong>。如涉及未成年人，请遵守适用特殊保护要求。开发者不替你决定合法依据，也不接收这些业务数据。</p>
+        <p>扩展自身没有登录、绑定手机号/邮箱、订阅、支付、客服聊天收集或云同步，因此开发者不会收到你的员工名单、工资、银行尾号、导入文件、问答、AI 提示、导出文件或使用统计。若你主动发邮件寻求支持，你提供的信息由你决定，开发者仅用于回复/支持并在合理期限后处理。</p>
+
+        <h3>4. 数据保存位置、保留期限与删除</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>数据</th><th>位置</th><th>保留与删除</th></tr></thead>
+            <tbody>
+              <tr><td>当前业务数据、公司设置、AI 设置、当前账期等</td><td>当前浏览器配置的 <code>chrome.storage.local</code>，键 <code>xiaohe.finance.state.v1</code></td><td>直到你替换/清空、重置演示数据、卸载扩展或清除浏览器数据；不使用 <code>chrome.storage.sync</code>。</td></tr>
+              <tr><td>数据快照（可能含完整业务状态）</td><td>本机 IndexedDB <code>ai-finance-history-v1</code> → <code>snapshots</code></td><td>自动保留<strong>最近 10 份</strong>；新快照写入时清理更旧的。可恢复、下载或清空。</td></tr>
+              <tr><td>变更记录（字段前后值、摘要、原因等）</td><td>本机 IndexedDB <code>ai-finance-history-v1</code> → <code>audit</code></td><td>保留<strong>最近 10 天</strong>；记录新变化或读取审计时清理过期记录；可在“清空快照与审计”删除。</td></tr>
+              <tr><td>导出的 JSON、CSV、Excel、快照/审计等</td><td>你的下载文件夹或你选择的其他位置</td><td>由你控制；扩展不追踪、不删除、不同步这些副本。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>快照可能完整含员工、工资、导入原始表、设置等敏感信息；变更记录可能含字段前后值。它们全部留在本机，<strong>没有应用层端到端加密</strong>。浏览器/操作系统可能以其方式保护或处理本机资料，受其条款约束。Microsoft Edge 商店/浏览器自身可能为安装、更新、安全独立处理扩展安装/更新信息；这不属于本扩展向开发者上传业务数据，也不受开发者控制。</p>
+
+        <h3>5. 本地 AI：默认、发送内容与第三方边界</h3>
+        <h4>5.1 两种且仅两种提供者</h4>
+        <ol>
+          <li><strong>浏览器内置的本地语言模型：</strong>如果浏览器向扩展页面暴露可用的 <code>LanguageModel</code> / <code>ai.languageModel</code>，扩展通过该 API 提交提示。是否可用取决于浏览器版本、地区、硬件、策略以及浏览器是否提供/下载模型，并非每台电脑都有。</li>
+          <li><strong>你自行配置的本机端点：</strong>Ollama 或 OpenAI 兼容的本机 HTTP 端点，仅允许 <code>http://127.0.0.1</code> 或 <code>http://localhost</code>。没有填写并保存端点与模型名、且未同意本机地址权限时，不会调用这类端点。保存时浏览器会请求该地址的访问权限；拒绝则设置不保存并继续使用本地规则。当前不接受远程域名、HTTPS 或云端 API key。</li>
+        </ol>
+        <p>扩展不会把数据发给开发者服务器、云端大模型、广告或分析服务，也没有云端兜底。</p>
+
+        <h4>5.2 真实默认：AI 不是默认关闭</h4>
+        <p>当前默认是<strong>启用 AI、提供者 <code>auto</code>（自动）、<code>preferFirst: false</code></strong>：</p>
+        <ul>
+          <li>规则问答优先；若规则未理解问题，而浏览器内置本地模型已就绪，扩展可<strong>自动</strong>把该次问小禾提示交给它。设为你说的“优先 AI”时，就绪的内置模型会更早介入。</li>
+          <li>数据页的复杂自然语言筛选在本地规则解析不了时，也会尝试已就绪的提供者。</li>
+          <li>“AI 补全映射”只在你点击按钮时运行。</li>
+          <li>Ollama / 本机兼容端点只有在你填写端点与模型、保存并授予本机地址权限后才可能被选中；<code>auto</code> 先尝试内置模型，再尝试已配置的本机端点。</li>
+          <li>你可在「数据与设置 → AI 增强设置」选择“关闭 AI（只用规则）”、仅浏览器内置、仅本机端点或自动。AI 不可用、超时、返回非白名单/低置信度结果时，自动回退本地规则。</li>
+        </ul>
+
+        <h4>5.3 可能发送给模型的内容</h4>
+        <ul>
+          <li><strong>问小禾：</strong>你的问题、当前账期/可用月份、可用指标名称、可用部门名称列表及静态提示。不直接发送完整工资表、员工明细或完整状态；但你在问题里写的任何个人信息或部门名会随问题发送给所选模型。</li>
+          <li><strong>自然语言筛选：</strong>你输入的筛选语句，以及可用的部门、状态、类型、指标名称等静态筛选上下文；不发送表格行值。</li>
+          <li><strong>AI 表头映射（仅你点击按钮时）：</strong>工作表名、识别出的表种、每列的列名、类型、当前角色，以及<strong>每列最多 2 个非空样例值</strong>（从前 40 行取，每个最多 28 字符）。样例可能含员工姓名、工号、银行卡后四位、金额、备注等真实表格内容。若不想交给当前模型，请不要点击“AI 补全映射”，并可在设置中关闭 AI；规则/手动映射仍可用。</li>
+          <li><strong>连接测试：</strong>只发固定测试句，不含业务数据。</li>
+        </ul>
+        <p>模型只提出查询计划、筛选条件或字段映射建议；结果经本地白名单校验，金额与表格由本地规则计算，写入前由你确认。AI 可能出错，详见使用条款。</p>
+
+        <h4>5.4 浏览器/Ollama 提供者的条款</h4>
+        <p>浏览器内置模型由浏览器/模型提供者提供，其模型下载、更新、日志与数据处理受该提供者条款约束，本扩展无法控制。你自行安装 Ollama 或兼容服务、选择或下载模型时，须遵守其许可证、条款与隐私政策；安装、更新、模型下载与本地日志等由该软件及你负责。使用本机端点意味着提示会通过回环 HTTP 发给该服务，它可能在本机记录、缓存或由你配置的模型处理；请按敏感工资数据的要求保护本机服务与端口。<strong>本扩展无法保证第三方浏览器提供者或 Ollama 的网络行为、遥测或永不变化。</strong></p>
+
+        <h4>5.5 “不上传”不等于“绝对零网络”</h4>
+        <p>若配置本机端点，扩展会向 <code>127.0.0.1</code> / <code>localhost</code> 发起 HTTP 请求；浏览器可能为内置模型下载/更新模型；你主动打开帮助/支持网站或使用第三方文件夹同步也会联网；Edge 商店/浏览器更新也联网。这些不等于把工资明细上传到开发者云端，但不应把产品描述为“完全没有网络请求”。</p>
+
+        <h3>6. 共享、出售与第三方服务</h3>
+        <p>开发者<strong>不出售、不出租、不交易</strong>你的业务数据，不用于跨站广告、画像或无关用途；也不捆绑第三方分析、广告或推送 SDK。由于扩展不向开发者上传业务数据，开发者通常不持有你可通过开发者访问或删除的业务数据。可能的第三方处理仅限：你选择使用的浏览器内置本地模型；你安装并配置的 Ollama/兼容本机服务及模型；你主动导出/分享的文件、打开的外部帮助/支持页、选择的同步服务；Microsoft Edge 商店/浏览器为分发、安装、更新、安全进行的处理。当前没有云端 AI、第三方分析或远程代码；若未来引入，我们会在生效前更新本政策和商店声明，并按规定取得必要同意。</p>
+
+        <h3>7. 导出、备份与明文风险</h3>
+        <ul>
+          <li>“导出 JSON 备份”导出当前业务数据与设置（含 AI 设置等）；CSV、Excel、快照 JSON、审计 JSON 也在你主动操作时本地生成。它们都是<strong>未加密明文</strong>，可能含完整敏感信息。</li>
+          <li>文件生成后由你控制；复制、分享、删除、放入网盘同步文件夹由你决定并受所选服务条款约束。请限制访问、妥善保管并在不需要时安全删除。</li>
+          <li>请定期备份。卸载、清除浏览器数据、存储配额不足或设备/浏览器故障可能丢失本地数据或历史；开发者没有副本，无法替你恢复。</li>
+          <li>导入 JSON 备份或恢复快照会替换当前业务数据，并可能生成新快照/变更记录；不会自动删除设备或历史中所有此前副本。应用内清空也不会删除已导出的文件。</li>
+        </ul>
+
+        <h3>8. 你的选择、撤回与删除</h3>
+        <ul>
+          <li><strong>导出备份：</strong>下载当前 JSON 备份、快照或审计 JSON；导出前确认保存位置。</li>
+          <li><strong>删除部分记录：</strong>编辑员工/工资记录；删除奖励/惩罚记录；移除已导入的数据表；恢复旧快照（会替换当前业务数据）。</li>
+          <li><strong>清空所有数据：</strong>把当前业务数据替换为空白公司；此操作会记录一次变化，<strong>不会自动清空已有快照/变更历史</strong>，旧数据可能仍在快照中。如需清除历史，请另用下方操作。</li>
+          <li><strong>清空快照与审计：</strong>删除 IndexedDB 中全部快照与变更记录，随后以当前数据保留一份新的初始快照。要连当前数据一起清除，请先“清空所有数据”，再清空历史。</li>
+          <li><strong>重置演示数据：</strong>用合成演示数据替换当前业务数据；此前状态可能留在快照/审计中，清除方式同上。</li>
+          <li><strong>关闭 AI / 撤回本机访问：</strong>在 AI 设置选择“关闭 AI（只用规则）”即不再发起 AI 调用；可在浏览器扩展设置中撤销已授予的本机地址访问权限（入口随 Edge 版本而变），或卸载扩展。关闭 AI 不影响规则问答、导入、导出和备份。</li>
+          <li><strong>卸载扩展或清除浏览器数据：</strong>通常会移除该扩展的 <code>chrome.storage.local</code> 与 IndexedDB 数据；不会删除你另行导出的文件。浏览器备份/同步处理以其政策为准。</li>
+        </ul>
+        <p>如你要求开发者协助处理支持邮件中的个人信息，可通过第 1 节邮箱提出；业务数据不在开发者手中，无法由开发者代为导出或删除，需你在本机操作。</p>
+
+        <h3>9. 安全</h3>
+        <p>扩展依赖浏览器扩展存储与 IndexedDB，<strong>未对本地数据或导出文件加密</strong>，也没有多用户登录、角色隔离或审批。能访问你的设备、操作系统账户、浏览器配置、浏览器开发者工具或具有高权限的程序/扩展的人，可能看到这些数据。请使用操作系统账户、磁盘加密等适当措施，在共用电脑上及时清理，妥善保管备份，不要将真实工资样本发到公开渠道。</p>
+
+        <h3>10. 儿童</h3>
+        <p>AI财务是面向小公司办公/财务场景的工具，不面向儿童，也不得由儿童单独使用。开发者不会有意收集儿童个人信息；若员工数据包含未成年人信息，使用者须遵守相应的监护人同意等法律要求。</p>
+
+        <h3>11. 政策更新</h3>
+        <p>我们会在功能、权限、AI 数据流或法律要求变化时更新本政策，并更新页面顶部“最后更新日期”。重大变更会在扩展更新/商店 listing 中以显著方式提示，必要时在处理前取得新同意。请定期查看最新版本。</p>
+
+        <h3>12. 联系与状态</h3>
+        <p>支持/隐私联系邮箱：<a href="mailto:ztengfei@hotmail.com">ztengfei@hotmail.com</a><br>发布者：<strong>Tengfei</strong><br>最后更新：2026-12-27。</p>
+        <p>本政策用于说明产品目前的数据处理方式，不构成法律意见。如本政策的任何内容与适用的强制性法律规定冲突，以该等规定为准。</p>
+      </section>
+
+      <section id="en" lang="en" class="en" aria-labelledby="en-title">
+        <a class="top" href="#zh" lang="zh-CN">↑ 返回中文 / Back to Chinese</a>
+        <h2 id="en-title">AI Finance Privacy Policy (English)</h2>
+        <p class="lead">AI Finance is a local-first payroll and finance assistant extension maintained by an individual developer. It needs no account, and the developer has no server that receives your business data. Data stays in your current browser, AI is local-only, and files you choose to export are plaintext.</p>
+        <div class="note"><strong>Read this first:</strong> the extension does not collect or upload business data to the developer, and has no ads, profiling or sale of data. <strong>AI is enabled in “Auto” mode by default; it is not off by default.</strong> If the browser provides a ready built-in local model, it may be invoked automatically when rule-based Ask Xiaohe answering does not understand a question. Ollama is used only after you enter and save an endpoint/model and grant the local-host permission. See section 5.</div>
+
+        <h3>1. Operator, scope and contact</h3>
+        <p>AI Finance is developed and maintained by one independent individual developer. It is <strong>not a company and does not represent Microsoft, Microsoft Edge, or any government or regulator</strong>. Publisher display name: <strong>Tengfei</strong> (public display name confirmed by the user).</p>
+        <p>This policy applies to the extension only. It does not apply to Microsoft Edge, your browser/OS, a browser-built-in model provider, Ollama or other software/models you install, or third-party sites, folders or cloud-sync services you open or export to. Those third parties have their own terms and privacy policies.</p>
+        <p>Support/privacy email: <a href="mailto:ztengfei@hotmail.com">ztengfei@hotmail.com</a>. We usually review and respond to support emails within a reasonable time.</p>
+
+        <h3>2. At-a-glance summary</h3>
+        <ul>
+          <li><strong>Individual developer, no account, no developer-operated server.</strong> No registration or login. The developer has no server, cloud database or account system that receives or stores your business data.</li>
+          <li><strong>No collection or upload to the developer.</strong> No advertising, telemetry, usage analytics, tracking, crash reporting, profiling or sale of data.</li>
+          <li><strong>Local to the current browser by default.</strong> Current business data is in <code>chrome.storage.local</code>; snapshots and change records are in local IndexedDB.</li>
+          <li><strong>AI is local-only.</strong> It may call only a browser-provided built-in local model or a loopback endpoint (<code>127.0.0.1</code> / <code>localhost</code>) you explicitly configure and authorise. There is no developer server or cloud AI fallback. AI is enabled in “Auto” mode by default and can be turned off in settings.</li>
+          <li><strong>Your exports are plaintext.</strong> JSON backups, snapshots/audit exports, CSV and Excel are not encrypted and are under your control after export.</li>
+        </ul>
+
+        <h3>3. Data we process and why</h3>
+        <p>“Processing” means local reading, calculation, storage, display and export; <strong>it does not mean remote collection by the developer</strong>. To provide payroll, housing provident fund, reward/penalty, import, query, chart, backup and history features, the extension processes the following locally, depending on what you enter or import:</p>
+        <ul>
+          <li>company/organisation name and payroll settings (e.g. income-tax threshold, social-insurance and housing-provident-fund rates);</li>
+          <li>employee records: name, employee ID, department, role, start date, status, base salary, allowances, performance pay, contribution bases, special additional deductions, etc.;</li>
+          <li>payroll records: month, gross/net pay, salary items, deductions, rewards/penalties, income tax, personal/employer social insurance and housing provident fund, employer cost, last four bank-card digits, notes, etc.;</li>
+          <li>reward/penalty entries: employee, type, amount, date, reason/notes, etc.;</li>
+          <li>sheets/rows you import from CSV / Excel / TSV / TXT / ODS, detected column names, original rows and imported tables (which may include other columns in your file, such as national ID numbers, phone numbers, bank account numbers, expenses, transactions or invoices, <strong>depending on what you import</strong>); and</li>
+          <li>analysis/Ask Xiaohe results and exports you create, plus related local snapshots and change records.</li>
+        </ul>
+        <p>This may include <strong>highly sensitive personal and financial information</strong>. It is used only for the features you request: display/editing, calculation, mapping checks, Q&amp;A/filtering, charts, snapshot history, import/export and backup; not for advertising, profiling, credit decisions, sale or unrelated purposes.</p>
+        <p><strong>Your responsibilities and legal basis:</strong> you (the person or company using AI Finance) decide which employee/finance data to enter, whether you are authorised, how to meet applicable notice/consent/policy duties and how long to keep it. Confirm your authority before entering/importing and provide only what is needed for payroll/finance administration; <strong>do not import unrelated national ID numbers, full bank-card numbers, health information or other unnecessary sensitive data</strong>. Follow special protections if employee data concerns minors. The developer does not choose your legal basis or receive this business data.</p>
+        <p>The extension has no login, phone/email binding, subscription, payment, support-chat collection or cloud sync, so the developer does not receive your employee roster, payroll, bank digits, imported files, questions, AI prompts, exports or usage analytics. If you email for support, you choose what to include; the developer uses it only to respond/support you and handles it after a reasonable period.</p>
+
+        <h3>4. Where data is stored, for how long, and how to delete it</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Data</th><th>Location</th><th>Retention and deletion</th></tr></thead>
+            <tbody>
+              <tr><td>Current business data, company and AI settings, current period, etc.</td><td><code>chrome.storage.local</code> in the current browser profile, key <code>xiaohe.finance.state.v1</code></td><td>Until you replace/clear it, reset to demo data, uninstall or clear browser data. <code>chrome.storage.sync</code> is not used.</td></tr>
+              <tr><td>Snapshots (may contain full business state)</td><td>Local IndexedDB <code>ai-finance-history-v1</code> → <code>snapshots</code></td><td>Automatically keeps the <strong>latest 10</strong>; older ones removed when a new snapshot is written. You can restore, download or clear them.</td></tr>
+              <tr><td>Change records (before/after values, summaries, reasons, etc.)</td><td>Local IndexedDB <code>ai-finance-history-v1</code> → <code>audit</code></td><td>Keeps the <strong>latest 10 days</strong>; expired records are pruned when recording or reading audit; removed by “Clear snapshots and audit”.</td></tr>
+              <tr><td>Exported JSON, CSV, Excel, snapshots/audit, etc.</td><td>Your Downloads folder or another location you choose</td><td>Controlled by you; the extension does not track, delete or sync these copies.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Snapshots may contain complete employee, payroll, imported source tables, settings and other sensitive information; change records may contain before/after field values. All remain local and are <strong>not encrypted at the application level</strong>. Your browser/OS may protect or process local data in its own way under its terms. Microsoft Edge or the Store may independently process extension installation/update information for distribution, updates and security; that is not this extension uploading business data to the developer and is outside the developer's control.</p>
+
+        <h3>5. Local AI: defaults, prompt content and third-party boundaries</h3>
+        <h4>5.1 Only two kinds of provider</h4>
+        <ol>
+          <li><strong>Browser-provided built-in local language model:</strong> if the browser exposes an available <code>LanguageModel</code> / <code>ai.languageModel</code>, the extension sends prompts through that API. Availability depends on browser version, region, hardware, policy and whether the model is provided/downloaded; it is not guaranteed on every computer.</li>
+          <li><strong>A local endpoint you configure:</strong> a local HTTP Ollama or OpenAI-compatible endpoint restricted to <code>http://127.0.0.1</code> or <code>http://localhost</code>. It is not called until you enter and save an endpoint/model and grant the local-host permission. Saving triggers a browser permission prompt; denial means the AI settings are not saved and rules remain. Remote domains, HTTPS and cloud API keys are not accepted by this version.</li>
+        </ol>
+        <p>The extension does not send data to a developer server, cloud LLM, advertising or analytics service, and has no cloud fallback.</p>
+
+        <h4>5.2 Actual default: AI is not off by default</h4>
+        <p>The current defaults are <strong>AI enabled, provider <code>auto</code>, <code>preferFirst: false</code></strong>:</p>
+        <ul>
+          <li>Rule-based answering runs first. If it does not understand a question and the browser's built-in local model is ready, the extension may <strong>automatically</strong> send that Ask Xiaohe prompt to it. Choosing “prefer AI when ready” makes a ready built-in model run earlier.</li>
+          <li>Complex natural-language filters may also try a ready provider when local rules cannot parse them.</li>
+          <li>“AI mapping” runs only when you click that button.</li>
+          <li>Ollama/local compatible endpoints can be selected only after you enter endpoint/model, save and grant the local-host permission; <code>auto</code> tries the built-in model first, then a configured local endpoint.</li>
+          <li>Under Data &amp; Settings → AI enhancement settings you can choose “Turn AI off (rules only)”, built-in only, local endpoint only or auto. Unavailable AI, timeout, or results outside the whitelist or below the confidence threshold fall back to local rules.</li>
+        </ul>
+
+        <h4>5.3 What may be sent to a model</h4>
+        <ul>
+          <li><strong>Ask Xiaohe:</strong> your question, current/available months, available metric names, available department names and static instructions. Not the complete payroll table, employee details or full state; any personal information or department name you type will be sent with the question to the selected model.</li>
+          <li><strong>Natural-language filtering:</strong> your filter phrase and static context such as departments, statuses, types and metric names; no table row values.</li>
+          <li><strong>AI column mapping (only after you click):</strong> worksheet name, detected table type, each column's name, type and current role, and <strong>up to two non-empty sample values per column</strong> (from the first 40 rows, each truncated to 28 characters). Samples may contain real employee names, employee IDs, last four bank-card digits, amounts or notes. If you do not want this given to the current model, do not click “AI mapping”; you may turn AI off in settings. Rules-only and manual mapping remain available.</li>
+          <li><strong>Connection test:</strong> a fixed test sentence only; no business data.</li>
+        </ul>
+        <p>Models only propose plans, filters or mappings. Results pass local whitelist validation, amounts and tables are computed locally, and you confirm before writing. AI can be wrong; see the Terms of Use.</p>
+
+        <h4>5.4 Browser/Ollama provider terms</h4>
+        <p>The browser's built-in model is supplied by the browser/model provider; downloads, updates, logs and processing are governed by that provider's terms and outside the extension's control. If you install Ollama or a compatible service and choose/download models, their licences, terms and privacy policies apply; installation, updates, downloads and local logs are your/the software's responsibility. A local endpoint means prompts go over loopback HTTP to that service, which may log/cache them locally or process them with models you configured. Protect the service and ports according to payroll sensitivity. <strong>The extension cannot guarantee third-party browser-provider or Ollama network behaviour, telemetry or future changes.</strong></p>
+
+        <h4>5.5 “No upload” is not “zero network traffic”</h4>
+        <p>A configured local endpoint means HTTP requests to <code>127.0.0.1</code> / <code>localhost</code>. Your browser may download/update models for its built-in model. Opening help/support sites or using third-party folder sync involves network traffic; the Edge Store/browser may update the extension. These do not mean payroll is uploaded to a developer cloud, but the product should not be described as making “no network requests at all”.</p>
+
+        <h3>6. Sharing, sale and third-party services</h3>
+        <p>The developer does <strong>not sell, rent or trade</strong> your business data, does not use it for cross-site advertising, profiling or unrelated purposes, and bundles no third-party analytics, advertising or push SDK. Because the extension does not upload business data to the developer, the developer generally does not hold business data you can access or delete through the developer. Possible third-party processing is limited to: a browser-built-in local model you choose to use; Ollama/compatible local services and models you install/configure; files you export/share, external help/support pages you open, or sync services you choose; and Microsoft Edge/Store/browser handling for distribution, installation, updates and security. There is currently no cloud AI, third-party analytics or remote code; if introduced, we will update this policy and store disclosures and obtain required consent before it takes effect.</p>
+
+        <h3>7. Exports, backups and plaintext risk</h3>
+        <ul>
+          <li>“Export JSON backup” exports current business data and settings (including AI settings). CSV, Excel, snapshot JSON and audit JSON are also generated locally when you ask. They are <strong>unencrypted plaintext</strong> and may contain complete sensitive information.</li>
+          <li>Once generated, exports are under your control; copying, sharing, deleting or putting them in a synced folder is your choice and subject to that service's terms. Restrict access, keep them safe and delete them securely when not needed.</li>
+          <li>Back up regularly. Uninstalling, clearing browser data, storage-quota failure or device/browser faults can lose local data or history; the developer has no copy and cannot recover it for you.</li>
+          <li>Importing a JSON backup or restoring a snapshot replaces current business data and may create new snapshots/change records; it does not automatically remove every prior copy from the device or history. In-app clearing does not delete previously exported files.</li>
+        </ul>
+
+        <h3>8. Your choices, withdrawal and deletion</h3>
+        <ul>
+          <li><strong>Export backups:</strong> download a current JSON backup, snapshot or audit JSON; check where it will be saved first.</li>
+          <li><strong>Delete particular records:</strong> edit employee/payroll records; delete reward/penalty entries; remove imported data tables; restore an older snapshot (replaces current business data).</li>
+          <li><strong>Clear all data:</strong> replaces current business data with a blank company. This records a change and <strong>does not automatically erase existing snapshots/change history</strong>; old data may remain in snapshots. To remove history, use the action below.</li>
+          <li><strong>Clear snapshots and audit:</strong> deletes all snapshots and change records in IndexedDB and then keeps one new initial snapshot of your current data. To remove current data too, first “Clear all data”, then clear history.</li>
+          <li><strong>Reset to demo data:</strong> replaces current business data with synthetic demo data; previous states may remain in snapshots/audit until cleared as above.</li>
+          <li><strong>Turn AI off / withdraw local access:</strong> select “Turn AI off (rules only)” to stop AI calls. You can revoke previously granted local-host access in browser extension settings (entry varies by Edge version), or uninstall. Turning AI off does not disable rule Q&amp;A, import, export or backup.</li>
+          <li><strong>Uninstall or clear browser data:</strong> normally removes the extension's <code>chrome.storage.local</code> and IndexedDB data; it does not delete files you exported separately. Browser backup/sync behaviour follows that browser's policies.</li>
+        </ul>
+        <p>To ask the developer to handle personal information in a support email, use the contact in section 1. Business data is not held by the developer, so the developer cannot export or delete it for you; use the local controls above.</p>
+
+        <h3>9. Security</h3>
+        <p>The extension relies on browser extension storage and IndexedDB. <strong>It does not encrypt local data or exports</strong>, and has no multi-user login, role separation or approval workflow. Anyone who can access your device, OS account, browser profile, browser developer tools, or a privileged program/extension may see the data. Use appropriate OS account/disk protections, clean up on shared computers, protect backups and do not post real payroll samples publicly.</p>
+
+        <h3>10. Children</h3>
+        <p>AI Finance is a tool for small-business office/finance use. It is not directed to children and is not intended for children to use on their own. The developer does not knowingly collect children's personal information. If employee data includes minors, the user must comply with applicable guardian-consent and other legal requirements.</p>
+
+        <h3>11. Changes</h3>
+        <p>We will update this policy when features, permissions, AI data flows or legal requirements change and will update the “Last updated” date at the top. Material changes will be highlighted in extension/store notices and, where required, new consent will be obtained before processing. Check back for the current version.</p>
+
+        <h3>12. Contact and status</h3>
+        <p>Support/privacy email: <a href="mailto:ztengfei@hotmail.com">ztengfei@hotmail.com</a><br>Publisher: <strong>Tengfei</strong><br>Last updated: 2026-12-27.</p>
+        <p>This policy explains how the product currently handles data and is not legal advice. If any part of this policy conflicts with applicable mandatory law, that law prevails to the extent of the conflict.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>AI财务 · 最后更新 2026-12-27 · Last updated 2026-12-27.</strong> 本页不构成法律意见，不加载外部脚本、字体、追踪或图片。 / This page is not legal advice and loads no external scripts, fonts, trackers or images.</p>
+      <p><a href="index.html">首页</a> · <a href="support.html">支持</a> · <a href="terms.html">用户协议</a> · <a href="mailto:ztengfei@hotmail.com">邮件联系</a></p>
+    </footer>
+  </div>
+</body>
+</html>
